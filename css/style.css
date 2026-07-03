@@ -1,0 +1,9 @@
+body{font-family:Arial;background:#f4f4f4;margin:0}
+header{background:#444;color:#fff;padding:15px}
+.container{width:800px;margin:20px auto;background:#fff;padding:20px;border:1px solid #ccc}
+input,button{padding:8px;margin:5px}
+input{width:250px}
+button{background:#666;color:#fff;border:none}
+table{width:100%;border-collapse:collapse;margin-top:15px}
+td,th{border:1px solid #999;padding:8px}
+a{text-decoration:none}
